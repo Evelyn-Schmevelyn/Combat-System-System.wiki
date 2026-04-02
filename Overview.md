@@ -1,0 +1,1 @@
+This package provides a simple way to implement the basics of a combat system into your game. 
