@@ -1,0 +1,19 @@
+# AnimationHandler.PlayAnimationClip
+
+### Declaration
+`PlayAnimationClip(AnimationClip clip, float blendSeconds = 0.1f, bool skipAlreadyPlayingCheck = false, bool loopAnimation = false)`
+
+### Parameters
+clip | The AnimationClip to be played
+
+blendSeconds | The duration of blending between the newly played animation and the previous pose
+
+skipAlreadyPlayingCheck | If true, the target will restart the animation if they are currently already playing it.
+
+loopAnimation | If true, the animation will continue to loop until another PlayAnimation or StopAnimation is called.
+
+### Description
+
+Plays the given Animation Clip on the connected GameObject, blending into and out of the animation for a given length of time (default 0.1 seconds)
+
+By default, it checks if the given Animation if already playing, in which case it returns and does nothing. This is to catch cases where the same animation is being set to play multiple times at once. If you want to skip this check, declare skipAlreadyPlayingCheck as false.
