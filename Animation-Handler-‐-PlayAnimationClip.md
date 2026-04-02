@@ -1,16 +1,16 @@
 # AnimationHandler.PlayAnimationClip
 
 ### Declaration
-`PlayAnimationClip(AnimationClip clip, float blendSeconds = 0.1f, bool skipAlreadyPlayingCheck = false, bool loopAnimation = false)`
+public void **PlayAnimationClip**(_AnimationClip_ **clip**, _float_ **blendSeconds** = 0.1f, _bool_ **skipAlreadyPlayingCheck** = false, _bool_ **loopAnimation** = false)
 
 ### Parameters
-clip | The AnimationClip to be played
+> `clip` - The AnimationClip to be played.
 
-blendSeconds | The duration of blending between the newly played animation and the previous pose
+> `blendSeconds` - The duration of blending between the newly played animation and the previous pose.
 
-skipAlreadyPlayingCheck | If true, the target will restart the animation if they are currently already playing it.
+> `skipAlreadyPlayingCheck` - If true, the target will restart the animation if they are currently already playing it.
 
-loopAnimation | If true, the animation will continue to loop until another PlayAnimation or StopAnimation is called.
+> `loopAnimation` - If true, the animation will continue to loop until another PlayAnimation or StopAnimation is called.
 
 ### Description
 
