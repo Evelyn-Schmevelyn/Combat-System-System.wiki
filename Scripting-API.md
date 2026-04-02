@@ -1,0 +1,30 @@
+# Combat System System - Scripting API
+Here you will find a basic API covering the different Components and Scriptable Objects in this package
+
+***
+## Data
+>- [In Development] Custom Move Data - Struct
+>- Damage Data
+>- Input Data
+>- Move Data
+>- Moveset
+
+## Dictionaries
+>- Animation Dictionary
+>- Collider Dictionary
+>- Event Dictionary
+>- Moveset Extender
+>- Position Dictionary
+
+## Handlers
+>- Animation Handler
+>- Damage Handler
+>- Hit Handler
+>- Input Handler
+>- Move Handler
+
+## Managers
+>- Combat Manager
+
+## Utility
+>- Collider Callback
