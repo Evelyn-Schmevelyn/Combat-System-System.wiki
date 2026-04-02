@@ -21,4 +21,4 @@ getAnimator | Returns _animator, the animator connected to this component. (Read
 
 StopAnimation | Stops any animation clip being played.
 
-GetCurrentAnimationClip | Returns the animation clip being played, if any.
+GetCurrentAnimationClip | Returns the AnimationClip being played, if any.
