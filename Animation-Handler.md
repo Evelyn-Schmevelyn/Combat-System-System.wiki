@@ -6,14 +6,15 @@ It used Unity Playables to play animation clips, and so can be used alongside an
 
 Requires an animator with a Runtime Controller to function. It, however, does not interfere with the animator at all, only using it for blending purposes. As such, an animator with a new Animator Runtime Controller can be used.
 
+***
 
-## Serialized Properties
+### Serialized Properties
 _animator | The animator connected to the handler. (Private)
 
-## Public Properties
+### Public Properties
 getAnimator | Returns _animator, the animator connected to this component. (Read Only)
 
-## Public Methods
+### Public Methods
 PlayAnimationClip | Plays a given animation clip.
 
 InsertAnimationClip | Blends from an already playing animation clip into a new one, before returning to the previous clip. 
