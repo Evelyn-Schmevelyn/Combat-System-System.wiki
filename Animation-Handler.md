@@ -17,7 +17,7 @@ getAnimator | Returns _animator, the animator connected to this component. (Read
 ### Public Methods
 [PlayAnimationClip](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Animation-Handler-%E2%80%90-PlayAnimationClip) | Plays a given animation clip.
 
-InsertAnimationClip | Blends from an already playing animation clip into a new one, before returning to the previous clip. 
+[InsertAnimationClip](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Animation-Handler-%E2%80%90-InsertAnimationClip) | Blends from an already playing animation clip into a new one, before returning to the previous clip. 
 
 StopAnimation | Stops any animation clip being played.
 
