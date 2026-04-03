@@ -19,11 +19,11 @@ Requires a [Damage Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-S
 `moveHandler` | The [Move Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MoveHandler) connected to this HitHandler, if any. (Read Only)
 
 ### Public Methods
-[`Hit`](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/ScriptingAPI-%E2%80%90-HitHandler.Hit) | Queues a hit to be handled.
+[`Hit`](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-HitHandler.Hit) | Queues a hit to be handled.
 
-[`Grab`](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/ScriptingAPI-%E2%80%90-HitHandler.Grab) | Queues a grab to be handled.
+[`Grab`](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-HitHandler.Grab) | Queues a grab to be handled.
 
-[`SetInvincible`](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/ScriptingAPI-%E2%80%90-HitHandler.SetInvincible) | Makes the HitHandler ignore any hits taken for a given number of FixedUpdate frames
+[`SetInvincible`](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-HitHandler.SetInvincible) | Makes the HitHandler ignore any hits taken for a given number of FixedUpdate frames
 
 `HandleGrabQueue` | Immediately handles grabs, calling [OnGrab](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-DamageHandler.OnGrab) on its connected [Damage Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-DamageHandler). Returns true if at least on hit was handled. Only call if very nessesary.
 
