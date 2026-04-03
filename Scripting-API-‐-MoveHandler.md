@@ -41,4 +41,4 @@ It requires an [Animation Handler](https://github.com/Evelyn-Schmevelyn/Combat-S
 
 [`GetParentMovesetAndIndex`](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MoveHandler.GetParentMovesetAndIndex) | Use to search for the connected movesetExtenders for the first apperance of the MoveData, outing the reference and index.
 
-[`GetActiveBlocks`](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MoveHandler.GetActiveBlocks) | Returns all active BlockingData in the current move.
+`GetActiveBlocks` | Returns all active BlockingData in the current move.
