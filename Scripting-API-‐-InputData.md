@@ -6,12 +6,7 @@ It consists of both the buton and the list of motions (if any) required to perfo
 
 ***
 
-### Serialized Properties
-`buttonName` | The name of the InputAction required to perform the move.
-
-`motion` | The InputMotion required to perform the move.
-
-### Public Properties
+### Properties
 `buttonName` | The name of the InputAction required to perform the move.
 
 `motion` | The InputMotion required to perform the move.
