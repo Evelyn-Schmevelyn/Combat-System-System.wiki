@@ -12,4 +12,4 @@ Called by a [Hit Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-Sys
 
 Overwrite this to create your own damage handling.
 
-Try not to call this method from outside the hit handler. Since it's set up to handle all registered hits at once, calling it with multiple lists in the same frame may cause problems.
+Try not to call this method from outside the [Hit Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-HitHandler). Since it's set up to handle all registered hits at once, calling it with multiple lists in the same frame may cause problems.
