@@ -4,10 +4,11 @@ This site will go through the process of installing and setting up this package,
 It will also dive into the ways each module works, how they work with others, and how to use them to achieve specific goals.
 
 # Package Overview
-This package provides a simple way to implement a combat system into your game.
-It is built to be system agnostic, but was built with certain use cases in mind, and so will favour those use cases.
+This package provides a simple way to implement a combat system into your game. It is built to be system agnostic, but was built with certain use cases in mind, and ao some parts will favour those use cases.
 
 It's suitable for setting up the basics for most combat systems, and is built to allow modification and extension to suit your desired end result. There are a few major limitation to keep in mind when deciding if you want to use this package or not.
+
+# Features
 
 # Where to go
 For instructions on installation and setting up the package, go to: [Setting Up](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Setting-Up)
