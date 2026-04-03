@@ -1,6 +1,6 @@
 # [DamageHandler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-DamageHandler).OnGrab
 ### Declaration
-public virtual bool **OnGrab**(_[HitHandler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-HitHandler)_ **hitHandler**, _Movedata.HitboxData.SuccessfulGrabData_ **data**, _Transform_ teleportPosition)
+public virtual bool **OnGrab**(_[HitHandler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-HitHandler)_ **hitHandler**, _Movedata.HitboxData.SuccessfulGrabData_ **data**, _Transform_ **teleportPosition**)
 
 ### Parameters
 > `hitHandler` - The [Hit Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-HitHandler) sending this call.
