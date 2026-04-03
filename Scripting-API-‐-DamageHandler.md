@@ -10,9 +10,9 @@ This is an abstract class. Alongside DamageData, you will need to create your ow
 
 ### Public Methods
 
-[OnHit](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-DamageHandler.OnHit) | The method called when recieving unblocked damage
+[`OnHit`](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-DamageHandler.OnHit) | The method called when recieving unblocked damage
 
-[OnBlock](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-DamageHandler.OnBlock) | The message called when recieving blocked damage
+[`OnBlock`](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-DamageHandler.OnBlock) | The message called when recieving blocked damage
 
-[OnGrab](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-DamageHandler.OnGrab) | The message called when an incoming grab attack is registered
+[`OnGrab`](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-DamageHandler.OnGrab) | The message called when an incoming grab attack is registered
 
