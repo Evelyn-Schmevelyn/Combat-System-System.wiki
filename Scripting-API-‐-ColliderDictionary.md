@@ -13,7 +13,7 @@ Used by [MoveData](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wik
 `colliders` | The array of ColliderData.
 
 ### Public Methods 
-[`SetActiveAtIndexes`](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-ColliderDictionary.SetActiveAtIndexes) | Sets the colliders at the given idexes on/off.
+[`SetActiveAtIndexes`](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-ColliderDictionary.SetActiveAtIndexes) | Sets the colliders at the given indexes on/off.
 
 [`ProvideCallbackAtIndexes`](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-ColliderDictionary.ProvideCallbackAtIndexes) | Provides a callback to the OnHit event for the colliders a the given indexes.
 
