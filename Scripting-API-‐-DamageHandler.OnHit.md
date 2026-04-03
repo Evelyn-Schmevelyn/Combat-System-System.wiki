@@ -1,14 +1,14 @@
-# DamageHandler.OnHit
+# [DamageHandler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-DamageHandler).OnHit
 ### Declaration
-public virtual bool **OnHit**(_HitHandler_ **hitHandler**, _List<DamageData>_ **data**)
+public virtual bool **OnHit**(_[HitHandler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-HitHandler)_ **hitHandler**, _List<[DamageData](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-DamageData)>_ **data**)
 
 ### Parameters
-> `hitHandler` - The hitHandler sending this call.
+> `hitHandler` - The [Hit Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-HitHandler) sending this call.
 
-> `data` - All the DamageData for the hits registered this frame
+> `data` - All the [Damage Data](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-DamageData) for the hits registered this frame
 
 ### Description
-Called by a HitHandler when unblocked damage is recieved. Return true if a hit was actually taken. Return false if it was dodged, for example
+Called by a [Hit Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-HitHandler) when unblocked damage is recieved. Return true if a hit was actually taken. Return false if it was dodged, for example
 
 Overwrite this to create your own damage handling.
 
