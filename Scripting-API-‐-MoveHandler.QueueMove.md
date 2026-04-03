@@ -1,4 +1,4 @@
-# MoveHandler.QueueMove
+# [MoveHandler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MoveHandler).QueueMove
 ### Declaration 
 public void **QueueMove**(_[MovesetExtender](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MovesetExtender)_ **moveset**, _int_ **moveIndex**)
 
@@ -9,7 +9,7 @@ public void **QueueMove**(_[MovesetExtender](https://github.com/Evelyn-Schmevely
 
 ### Description
 
-Queues a move to be played once there isn't a currentMove playing
+Queues a move to be played once there isn't a currentMove playing.
 
 If the move is in the queue for a number of FixedUpdate frames longer than the _moveQueueDuration, it gets removed from the queue
 
