@@ -18,7 +18,7 @@ Here you will find a basic API covering the different Components and Scriptable 
 >- Position Dictionary
 
 ## Handlers
->- Animation Handler
+>- [Animation Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Animation-Handler)
 >- Damage Handler
 >- Hit Handler
 >- Input Handler
