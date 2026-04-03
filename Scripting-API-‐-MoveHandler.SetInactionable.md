@@ -3,7 +3,7 @@
 public void **SetInactionable**(_int_ **fixedFrameDuration**)
 
 ### Parameters
->`fixedFrameDuration` - The duration in FixedUpdat frames for which to set the MoveHandler inactionable.
+>`fixedFrameDuration` - The duration in FixedUpdate frames for which to set the [Move Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MoveHnadler) inactionable.
 
 ### Description
 
