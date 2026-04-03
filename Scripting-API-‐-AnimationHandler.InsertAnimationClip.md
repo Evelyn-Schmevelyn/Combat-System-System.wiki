@@ -1,4 +1,4 @@
-# AnimationHandler.InsertAnimationClip
+# [AnimationHandler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-AnimationHandler).InsertAnimationClip
 
 ### Declaration
 public void **InsertAnimationClip**(_AnimationClip_ **clip**, _float_ **blendSeconds** = 0.1f, _bool_ **skipAlreadyPlayingCheck** = false)
