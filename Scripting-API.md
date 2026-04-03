@@ -20,9 +20,9 @@ Here you will find a basic API covering the different Components and Scriptable 
 ## Handlers
 >- [Animation Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-AnimationHandler)
 >- [Damage Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-DamageHandler)
->- Hit Handler
->- Input Handler
->- Move Handler
+>- [Hit Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-HitHandler)
+>- [Input Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-InputHandler)
+>- [Move Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MoveHandler)
 
 ## Managers
 >- Combat Manager
