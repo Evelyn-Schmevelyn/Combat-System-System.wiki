@@ -9,10 +9,10 @@ Requires an Animator with a Runtime Controller to function. It, however, does no
 ***
 
 ### Serialized Properties
-_animator | The animator connected to the handler. (Private)
+_animator | The Animator connected to the handler. (Private)
 
 ### Public Properties
-getAnimator | Returns _animator, the animator connected to this component. (Read Only)
+getAnimator | Returns _animator, the Animator connected to this component. (Read Only)
 
 ### Public Methods
 [PlayAnimationClip](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-AnimationHandler.PlayAnimationClip) | Plays a given animation clip.
