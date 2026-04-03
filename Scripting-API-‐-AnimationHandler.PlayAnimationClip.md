@@ -1,4 +1,4 @@
-# AnimationHandler.PlayAnimationClip
+# [AnimationHandler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-AnimationHandler).PlayAnimationClip
 
 ### Declaration
 public void **PlayAnimationClip**(_AnimationClip_ **clip**, _float_ **blendSeconds** = 0.1f, _bool_ **skipAlreadyPlayingCheck** = false, _bool_ **loopAnimation** = false)
