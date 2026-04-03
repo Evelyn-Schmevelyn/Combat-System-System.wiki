@@ -11,6 +11,8 @@ This is an abstract class. Alongside DamageData, you will need to create your ow
 ### Public Methods
 
 OnHit | The method called when recieving unblocked damage
+
 OnBlock | The message called when recieving blocked damage
+
 OnGrab | The message called when an incoming grab attack is registered
 
