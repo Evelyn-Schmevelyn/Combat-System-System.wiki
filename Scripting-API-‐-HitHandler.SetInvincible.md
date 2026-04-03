@@ -1,4 +1,4 @@
-# HitHandler.SetInvincible
+# [HitHandler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-HitHandler).SetInvincible
 ### Declaration
 public void **SetInvincible**(_int_ **fixedFramesDuration**)
 
