@@ -1,4 +1,4 @@
-# ColliderDictionary.SetActiveAtIndexes
+# [ColliderDictionary](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-ColliderDictionary).SetActiveAtIndexes
 ### Declaration
 public void **SetActiveAtIndexes**(_int[]_ **indexes**, _bool_ **setValue**)
 
