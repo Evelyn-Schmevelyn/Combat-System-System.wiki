@@ -1,4 +1,4 @@
-# HitHandler.Hit
+# [HitHandler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-HitHandler).Hit
 ### Declaration 
 public void **Hit**(_[MoveHandler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MoveHandler)_ **source**, _[DamageData](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-DamageData)_ **data**)
 
