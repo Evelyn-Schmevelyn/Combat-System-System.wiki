@@ -4,6 +4,7 @@ public virtual bool **OnHit**(_HitHandler_ **hitHandler**, _List<DamageData>_ **
 
 ### Parameters
 > `hitHandler` - The hitHandler sending this call.
+
 > `data` - All the DamageData for the hits registered this frame
 
 ### Description
