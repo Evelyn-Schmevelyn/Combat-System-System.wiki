@@ -1,4 +1,4 @@
-# MoveHandler.SetInactionable
+# [MoveHandler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MoveHandler).SetInactionable
 ### Declaration 
 public void **SetInactionable**(_int_ **fixedFrameDuration**)
 
