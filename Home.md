@@ -11,7 +11,7 @@ It's suitable for setting up the basics for most combat systems, and is built to
 # Features
 
 # Where to go
-For instructions on installation and setting up the package, go to: [Setting Up](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Manual---Setting-Up)
+For instructions on installation and setting up the package, go to: [Setting Up](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Manual-%E2%80%90-Setting-Up)
 
 # Limitations
 This package comes with a few limitations, some major and some minor:
