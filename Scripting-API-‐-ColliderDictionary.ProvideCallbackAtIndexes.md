@@ -1,6 +1,6 @@
 # [ColliderDictionary](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-ColliderDictionary).ProvideCallbackAtIndexes
 ### Declaration
-public void **ProvideCallbackAtIndexes**(_int[]_ **indexes**, _Action<Collider>_ **onCollisionCallback**, _[ColliderData](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-ColliderDictionary#colliderdata).ColliderType_ **filter**)
+public void **ProvideCallbackAtIndexes**(_int[]_ **indexes**, _Action\<Collider\>_ **onCollisionCallback**, _[ColliderData](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-ColliderDictionary#colliderdata).ColliderType_ **filter**)
 
 ### Parameters
 > `indexes` - The list of indexes to modify.
