@@ -1,4 +1,4 @@
-# DamageHandler.OnBlock
+# [DamageHandler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-DamageHnadler).OnBlock
 ### Declaration
 public virtual bool **OnBlock**(_[HitHandler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-HitHandler)_ **hitHandler**, _List<[DamageData](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-DamageData)>_ **data**)
 
