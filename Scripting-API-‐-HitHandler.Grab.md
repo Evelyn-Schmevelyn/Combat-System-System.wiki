@@ -1,4 +1,4 @@
-# HitHandler.Grab
+# [HitHandler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-HitHandler).Grab
 ### Declaration 
 public void **Grab**(_[MoveHandler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MoveHandler)_ **source**, _MoveData.HitboxData.SuccessfulGrabData_ **data**)
 
