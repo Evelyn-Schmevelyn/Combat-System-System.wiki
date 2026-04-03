@@ -32,6 +32,11 @@ It consists of both the buton and the list of motions (if any) required to perfo
 > ***
 > ### Serialized Properties
 > `direction` | The direction in Numpad Notation for the direction.  
-> `duration` | The duration in FixedUpdate frames the direction needs to be held down for before being considered valid. Useful for charg inputs.  
+> `duration` | The duration in FixedUpdate frames the direction needs to be held down for before being considered valid.  
+> `window` | The duration in FixedUpdate frames between this input and the last before it becomes invalid.  
+> `strict` | Whether an adjacent input should be considered invalid or not.
+> ### Public Properties
+> `direction` | The direction in Numpad Notation for the direction.  
+> `duration` | The duration in FixedUpdate frames the direction needs to be held down for before being considered valid.  
 > `window` | The duration in FixedUpdate frames between this input and the last before it becomes invalid.  
 > `strict` | Whether an adjacent input should be considered invalid or not.
