@@ -5,17 +5,17 @@ Here you will find a basic API covering the different Components and Scriptable 
 
 ## Data
 >- [In Development] Custom Move Data
->- Damage Data
->- Input Data
->- Move Data
->- Moveset
+>- [Damage Data](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-DamageData)
+>- [Input Data](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-InputData)
+>- [Move Data](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MoveData)
 
 ## Dictionaries
->- Animation Dictionary
->- Collider Dictionary
->- Event Dictionary
->- Moveset Extender
->- Position Dictionary
+>- [Animation Dictionary](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-AnimationDictionary)
+>- [Collider Dictionary](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-ColliderDictionary)
+>- [In Development] Event Dictionary
+>- [Moveset](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-Moveset)
+>- [Moveset Extender](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MovesetExtender)
+>- [Position Dictionary](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-PositionDictionary)
 
 ## Handlers
 >- [Animation Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-AnimationHandler)
@@ -25,7 +25,7 @@ Here you will find a basic API covering the different Components and Scriptable 
 >- [Move Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MoveHandler)
 
 ## Managers
->- Combat Manager
+>- [Combat Manager](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-CombatManager)
 
 ## Utility
->- Collider Callback
+>- [Collider Callback](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-ColliderCallback)
