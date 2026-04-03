@@ -1,4 +1,4 @@
-# MoveHandler.GetParentMovesetAndIndex
+# [MoveHandler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MoveHandler).GetParentMovesetAndIndex
 ### Declaration 
 public void **GetParentMovesetAndIndex**(_[MoveData](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MoveData)_ **move**, _out [MovesetExtender](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MovesetExtender)_ **moveset**, _out int_ **moveIndex**)
 
