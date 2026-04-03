@@ -1,6 +1,6 @@
 # ColliderDictionary.SetActiveAtIndexes
 ### Declaration
-public void **ColliderDictionary.SetActiveAtIndexes**(_int[]_ **indexes**, _bool_ **setValue**)
+public void **SetActiveAtIndexes**(_int[]_ **indexes**, _bool_ **setValue**)
 
 ### Parameters
 > `indexes` - The list of indexes to modify.
