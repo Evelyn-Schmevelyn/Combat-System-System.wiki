@@ -8,10 +8,10 @@ This package provides a simple way to implement a combat system into your game. 
 
 It's suitable for setting up the basics for most combat systems, and is built to allow modification and extension to suit your desired end result. There are a few major limitation to keep in mind when deciding if you want to use this package or not.
 
-# Features
-
 # Where to go
-For instructions on installation and setting up the package, go to: [Setting Up](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Manual-%E2%80%90-Setting-Up)
+For instructions on installation and setting up the package, go to [Setting Up](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Manual-%E2%80%90-Setting-Up).
+
+For scripting help, go to the [Scripting API](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API).
 
 # Limitations
 This package comes with a few limitations, some major and some minor:
