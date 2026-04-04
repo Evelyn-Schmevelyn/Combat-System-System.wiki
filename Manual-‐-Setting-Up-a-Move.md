@@ -28,7 +28,7 @@ This is the [Input Data](https://github.com/Evelyn-Schmevelyn/Combat-System-Syst
 ### Animation Data
 
 This holds the data for the actual animation of the move. If `Is Holdable` is true, you will have three sections here, otherwise there will be just one.
-For an easier time tweaking this, use the [Move Data Previewer](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Manual-%E2%80%90-Move-Data-Previewer)
+For an easier time tweaking this, use the [Move Data Previewer](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Manual-%E2%80%90-Setting-Up-a-Move#move-data-previewer)
 
 - `Animation` is the AnimationClip the move will play when performed.
 
