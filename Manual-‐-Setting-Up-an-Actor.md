@@ -1,4 +1,4 @@
-# Setting up a character
+# Setting Up an Actor
 
 Setting up a character to work with all aspects of this package is not nessesary. The components work, for the most part, independently from one-another.   As such this section will be split into sub sections for each part. If this is your first time working with this project, I suggest you do them all in order.
 
