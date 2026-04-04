@@ -62,3 +62,12 @@ To create one, go to `Assets -> Create -> Combat System System -> Moveset`
 Once you have created one, insert all the moves you want to be performable by its users into the moves section, then connect it to your user's [Moveset Extender](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MovesetExtender).
 
 For more information on them, see the [API](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-Moveset)
+
+# Move Data Previewer
+
+This is a window for scrubbing through your animations to help line up your Hitbox/Hurtbox timings. `Windows -> CombatSystemSystem -> Move Data Previewer`
+
+To start using it, select an actor with a [Move Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MoveHandler) in your scene, or select one through the object field.  
+- The collumn of the left is the list of moves attached to all of the Move Handler. Select one of them.
+- If the selected move is holdable, or has any Successful Grab Data, there will be a dropdown to select which animation you want to scrub through
+- If a grab animation is selected, you can input an Animator. This animator will try to play the grab victim's animation.
