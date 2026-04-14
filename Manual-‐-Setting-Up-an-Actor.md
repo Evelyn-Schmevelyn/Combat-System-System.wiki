@@ -1,6 +1,6 @@
 # Setting Up an Actor
 
-Setting up a character to work with all aspects of this package is not nessesary. The components work, for the most part, independently from one-another.   As such this section will be split into sub sections for each part. If this is your first time working with this project, I suggest you do them all in order.
+Setting up a character to work with all aspects of this package is not necessary. The components work, for the most part, independently from one-another.   As such this section will be split into sub sections for each part. If this is your first time working with this project, I suggest you do them all in order.
 
 ### Animation Handler
 
@@ -30,7 +30,7 @@ To set it up:
 > You should place this one the same game object as your Move Handler. If you do not have a Move Handler on the same game object, one will be created.
 2. Set up your Unity Input System. You will need a Vector2 axis for motion inputs, and any number of buttons. For more information, see [Setting up the Input System](https://learn.unity.com/course/using-the-input-system-in-unity/tutorial/setting-up-the-input-system?version=2020.1)
 3. Assign the Vector2 input reference to the Motion Reference field.
-4. Assign the button inputs to the Input Refernce arry field. These will be the buttons that start a move when pressed.
+4. Assign the button inputs to the Input Reference array field. These will be the buttons that start a move when pressed.
 
 ### Hit Handler
 
@@ -42,7 +42,7 @@ To set it up:
 2. Create some colliders. These will the the hurtboxes for the hit handler.
 3. Assign those colliders to the "Stating Colliders" array in the Hit Handler.
 
-Hit Handlers require a [Damage Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MoveHandler) to function. These are custom Mono Behviours you will have to write, using the base class as a template.
+Hit Handlers require a [Damage Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MoveHandler) to function. These are custom Mono Behaviors you will have to write, using the base class as a template.
 
 ### Moveset Extender
 
@@ -58,7 +58,7 @@ To set one up:
 1. Create a [Collider Dictionary](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-ColliderDictionary) component. `Add Component -> Combat System System -> Collider Dictionary`
 2. Create some colliders to act as hitboxes.
 3. Create some colliders to act as hurtboxes.
-4. Assign these colliders to the Collider Dictionary's "Colliders" array field, making sure to lable their type correctly.
+4. Assign these colliders to the Collider Dictionary's "Colliders" array field, making sure to label their type correctly.
 5. If you have a Moveset Extender set up, attach the Collider Dictionary to it.
 
 ### Position Dictionary
