@@ -20,9 +20,9 @@ This is the [Input Data](https://github.com/Evelyn-Schmevelyn/Combat-System-Syst
 
 - The `Select Input` dropdown will let you select an input from your Global Input Settings. If your desired input is not found here, select custom and enter the input's name into the `Input Name` field. For this to work on your actor, make sure it has an InputHandler with the same input in its `Input Reference` array field.
 - The `Motion` array field is a list of motion inputs required to perform the move, performed top to bottom prior to pressing the input in `Input Name`.
-> - The left side is the motion direction. The number is the direction in NumpadNotation, and is what the system uses under the hood. The direction in the arrows is the actual direction.
+> - The left side is the motion direction. The number is the direction in Numpad Notation, and is what the system uses under the hood. The direction in the arrows is the actual direction.
 > - `Duration` is the length of time the motion needs to be held before advancing to the next. (Measured in FixedUpdate frames)
-> - `Window` is the maximum length of time between the previous input and the current one allowabe. (Also measured in FixedUpdate frames)
+> - `Window` is the maximum allowable length of time between the previous input and the current one. (Also measured in FixedUpdate frames)
 > - `Is Strict` decides if an an adjacent input is considered valid. i.e. left-up will still be considered valid for an input requiring a left motion.
 
 ### Animation Data
@@ -33,7 +33,7 @@ For an easier time tweaking this, use the [Move Data Previewer](https://github.c
 - `Animation` is the AnimationClip the move will play when performed.
 
 - `Hitboxes` is an array of both Hitboxes and Hurtboxes that will activate over the course of move. For this to appear, you must connect an animation.
-> - `Collider Dictionary References` is an array of integers refering to the indexes of the colliders associated with this Hitbox/Hurtbox. They will be the same as the Element number in your [Collider Dictionary](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-ColliderDictionary). _(Warning: Activationg the same collider on two or more hitboxes that are active at the same time will cause problems. If you need the same collider multiple times, I suggest you duplicate it so that you have two identical colliders rather than using the same one.)_
+> - `Collider Dictionary References` is an array of integers referring to the indexes of the colliders associated with this Hitbox/Hurtbox. They will be the same as the Element number in your [Collider Dictionary](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-ColliderDictionary). _(Warning: Activating the same collider on two or more hitboxes that are active at the same time will cause problems. If you need the same collider multiple times, I suggest you duplicate it so that you have two identical colliders rather than using the same one.)_
 > - The next slider and inputs are the frames (in Animation time) that the Hitbox/Hurtbox will turn on and off.
 > - `Damage Data` is the [DamageData](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-DamageData) for this attack. For more info on it, read the API
 > - `Successful Grab Data` is the data used to make a grab attack work. Only use this if you intend to make this attack a grab.
@@ -46,7 +46,7 @@ For an easier time tweaking this, use the [Move Data Previewer](https://github.c
 
 - `Blocks` are a list of blocking frames.
 > - The top slider and inputs are the frames (in Animation time) that the block will turn start and end.
-> - `Max Coverage Angle` is the angle in degrees that the block covers, starting from the gameobject origin and facing towards its Transform.forward
+> - `Max Coverage Angle` is the angle in degrees that the block covers, starting from the game object's origin and facing towards its Transform.forward
 > - `Is Parry` is still in development, but will decide whether these are parry frames or blocking frames.
 
 - `Cancels Into Moves` is a list of moves that this one can cancel into. It consists of a MoveData for the move being canceled into, as well as the duration of time this is possible for.
@@ -68,6 +68,6 @@ For more information on them, see the [API](https://github.com/Evelyn-Schmevelyn
 This is a window for scrubbing through your animations to help line up your Hitbox/Hurtbox timings. `Windows -> CombatSystemSystem -> Move Data Previewer`
 
 To start using it, select an actor with a [Move Handler](https://github.com/Evelyn-Schmevelyn/Combat-System-System/wiki/Scripting-API-%E2%80%90-MoveHandler) in your scene, or select one through the object field.  
-- The collumn of the left is the list of moves attached to all of the Move Handler. Select one of them.
+- The column of the left is the list of moves attached to all of the Move Handler. Select one of them.
 - If the selected move is holdable, or has any Successful Grab Data, there will be a dropdown to select which animation you want to scrub through
 - If a grab animation is selected, you can input an Animator. This animator will try to play the grab victim's animation.
